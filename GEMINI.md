@@ -19,6 +19,7 @@ npm test && npm run lint
 HTML/CSS/JavaScript: Follow standard conventions
 
 ## Recent Changes
+- 002-pause-resume-clock: Added HTML/CSS/JavaScript + None
 - 001-countdown-clock: Added HTML/CSS/JavaScript + None
 
 <!-- MANUAL ADDITIONS START -->
