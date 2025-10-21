@@ -31,7 +31,7 @@
 
 *GATE: Must pass before Phase 0 research. Re-check after Phase 1 design.*
 
-[Gates determined based on constitution file]
+*   **Simplicity and Clarity**: Does the proposed solution adhere to the principle of simplicity and clarity? Is there a simpler way to achieve the same goal?
 
 ## Project Structure
 
